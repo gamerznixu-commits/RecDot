@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">RecDot 3a</string>
+    <string name="header_title">RECDOT 3A</string>
+    <string name="header_subtitle">GLYPH · ZONE B · 24111</string>
+    <string name="cd_diagnostics">Glyph SDK and device status</string>
+    <string name="cd_phone_preview">Nothing Phone (3a) rear Glyph preview with Zone B segments B1 through B5</string>
+    <string name="cd_toggle_monitor">Toggle Rec Light camera monitor</string>
+
+    <string name="rec_light_title">Rec Light</string>
+    <string name="rec_light_status_off">OFF</string>
+    <string name="rec_light_status_armed">ARMED</string>
+    <string name="rec_light_status_recording">RECORDING</string>
+    <string name="rec_light_desc_off">Camera monitor idle · zero polling</string>
+    <string name="rec_light_desc_armed">Listening via CameraManager callback</string>
+    <string name="rec_light_desc_recording">Camera active · Zone B indicator live</string>
+    <string name="badge_zero_drain">EVENT-DRIVEN</string>
+
+    <string name="btn_test_blink">TEST BLINK</string>
+    <string name="btn_stop_test">STOP TEST</string>
+
+    <string name="section_target">TARGET SEGMENT</string>
+    <string name="mode_full_zone_b">Full Zone B (5 LEDs)</string>
+    <string name="mode_full_zone_b_sub">B1–B5 strip</string>
+    <string name="mode_single_dot">Single Dot</string>
+    <string name="mode_single_dot_sub">Subtle 1 LED</string>
+    <string name="dot_target_b1">B1 · Top</string>
+    <string name="dot_target_b3">B3 · Mid</string>
+
+    <string name="section_pattern">BLINK STYLE</string>
+    <string name="style_sharp_blink">Sharp Blink</string>
+    <string name="style_smooth_pulse">Smooth Pulse</string>
+    <string name="style_solid_on">Solid On</string>
+
+    <string name="section_tuning">OUTPUT TUNING</string>
+    <string name="label_blink_speed">Blink Speed</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+    <string name="label_brightness">Brightness</string>
+
+    <string name="zone_a_off">A · OFF</string>
+    <string name="zone_c_off">C · OFF</string>
+    <string name="zone_b_label">B</string>
+    <string name="zone_b_tap_hint">Tap B1 or B3 on preview</string>
+
+    <string name="preview_mode_badge">PREVIEW SIM</string>
+    <string name="hardware_mode_badge">GLYPH LINKED</string>
+    <string name="sim_camera_open">SIMULATE CAM</string>
+    <string name="sim_camera_close">CLOSE CAM</string>
+
+    <string name="notif_channel_name">Rec Light Monitor</string>
+    <string name="notif_channel_desc">Persistent low-priority status notification for event-driven camera monitoring on Nothing Phone (3a).</string>
+    <string name="notif_title_armed">Rec Light · ARMED</string>
+    <string name="notif_title_recording">Rec Light · RECORDING</string>
+    <string name="notif_body_armed">Watching camera events · Zone A &amp; C off</string>
+    <string name="notif_body_recording">Zone B indicator active · turnOff() on close</string>
+    <string name="notif_action_disarm">Turn Off</string>
+
+    <string name="diag_title">HARDWARE STATUS</string>
+    <string name="diag_device_model">Device Model</string>
+    <string name="diag_code_24111">Common.is24111()</string>
+    <string name="diag_glyph_sdk">Glyph SDK AAR</string>
+    <string name="diag_sdk_linked">Linked</string>
+    <string name="diag_sdk_fallback">Preview fallback</string>
+    <string name="diag_manifest_key">NOTHING_KEY Meta</string>
+    <string name="diag_zones_locked">Zone A &amp; C Policy</string>
+    <string name="diag_zones_policy_value">Locked OFF</string>
+    <string name="diag_camera_callback">AvailabilityCallback</string>
+    <string name="diag_active_cameras">Active Camera IDs</string>
+    <string name="diag_notif_perm">Notification Permission</string>
+    <string name="diag_note">Drop KetchumSDK AAR into app/libs and replace com.nothing.ketchum.NOTHING_KEY with your Nothing Developer key for direct hardware LED output on Phone (3a).</string>
+    <string name="diag_close">DONE</string>
+</resources>

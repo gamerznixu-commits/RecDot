@@ -1,0 +1,6 @@
+{
+  "name": "RecDot 3a",
+  "description": "Minimal Nothing Phone (3a) Zone B camera recording indicator with zero-polling CameraManager monitoring and live Glyph preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
