@@ -14,7 +14,7 @@ android {
 
   defaultConfig {
     applicationId = "com.aistudio.recdot3a.nqxvkr"
-    minSdk = 24
+    minSdk = 33
     targetSdk = 37
     versionCode = 1
     versionName = "1.0"
